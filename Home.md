@@ -15,13 +15,13 @@ Adding Servers
 --------------
 Right-Click on the Database Tree to Add/Edit/Delete servers or folders
 
-![Add Server](http://patf.net/images/AddServer.png)
+![Add Server](http://patf.com/images/AddServer.png)
 
 Running Queries against Multiple Servers (note the "ServerName" column... that tells you which server generated the result).
 
-![Run Query](http://www.patf.net/images/RunQuery.png)
+![Run Query](http://www.patf.com/images/RunQuery.png)
 
 Use Text mode to view stored procedures
-![Run Query](http://www.patf.net/images/sprocs.png)
+![Run Query](http://www.patf.com/images/sprocs.png)
 
 Note: Ownership of this repo was transferred to [jamisonr](https://github.com/jamisonr/DBMulicast) in 2012.
